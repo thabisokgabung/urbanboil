@@ -4,8 +4,8 @@
 
 🔗 **Live Site:** [urbanboil.co.za](https://urbanboil.co.za) 
 
-![Urban Boil Storefront Preview](https://raw.githubusercontent.com/thabisokgabung/urban-boil/main/assets/screenshot.png)
-*(Update `urban-boil` in the URL above to match your exact repository name)*
+![Urban Boil Storefront Preview](https://raw.githubusercontent.com/thabisokgabung/urbanboil/main/assets/screenshot.png)
+
 
 ---
 
